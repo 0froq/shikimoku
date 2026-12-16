@@ -1,10 +1,17 @@
 # shikimoku
 
-shikimoku is the TextMate-side grammar collection.
+shikimoku is a VS Code extension that provides syntax highlighting only, for 242 languages, using the TextMate grammars collected by [`tm-grammars`](https://github.com/shikijs/textmate-grammars-themes).
 
-It reuses mature or official TextMate grammars, only parses, and tags code nodes with TextMate scopes.
-It provides no LSP, no language service, and no colors.
-Colors come from the editor's color theme.
+It provides no LSP, no language service, and no semantic highlighting.
+It ships no colors or themes. Colors come from the editor's color theme.
+
+## What it includes
+
+- 242 grammars from `tm-grammars`, plus its 18 injection grammars for embedded languages.
+- 234 languages are detected automatically from file extensions and file names.
+- 8 grammars have no automatic file association: `angular-html`, `angular-ts`, `coq`, `html-derivative`, `nextflow-groovy`, `ts-tags`, `v`, `vue-html`. Pick them with Change Language Mode when needed.
+- Declarative only: no `main`, no extension host process.
+- Bundled grammars keep their upstream licenses. See `THIRD_PARTY_NOTICES.md`.
 
 ## Why
 
@@ -15,32 +22,17 @@ Different languages also have to be found one by one.
 shikimoku collects these grammars in one place.
 Install this one package and you get the syntax tags for its languages, without finding a grammar for each language or installing the matching language service.
 
-## Direction
+## Install
 
-Targets editors that use TextMate grammars, starting with VS Code.
+Not yet published to the VS Code Marketplace. Build and install a VSIX from a checkout:
 
-Grammar sources are based on `tm-grammars`.
-It only collects and normalizes TextMate grammars, contains no themes or colors, and is not an editor extension itself.
-shikimoku turns such grammars into a collection editors can use: it declares languages and file types, but starts no extension process and ships no themes.
-All 242 grammars in `tm-grammars` are included, along with its 18 injection grammars for embedded languages.
+```bash
+pnpm install
+pnpm dlx @vscode/vsce package --no-dependencies --out shikimoku.vsix
+code --install-extension shikimoku.vsix
+```
 
-Some languages depend on embedded languages and injection rules.
-shikimoku keeps those rules so highlighting matches the upstream grammar.
-
-Semantic highlighting is out of scope.
-
-## Relationship with mokume
-
-[mokume](https://github.com/0froq/mokume) is the Tree-sitter side of the same idea, in another repository.
-The two sides use different tag systems and do not aim to match.
-Both share the same philosophy.
-
-The name nods to Shiki.
-The 式 comes from Shiki, and 式目 refers to a set of rules, entries.
-If suitable later, this side could be considered for donation to shikijs.
-That is not a decision now.
-
-## Develop
+## Development
 
 ```bash
 pnpm install
@@ -53,6 +45,19 @@ pnpm test
 `pnpm sync` copies the grammars from the pinned `tm-grammars` version and regenerates `package.json` contributions and `THIRD_PARTY_NOTICES.md`.
 `pnpm check` also verifies the generated files are current.
 Do not edit `syntaxes/` or the generated `contributes` block by hand.
+
+See [`docs/MAINTAINING.md`](docs/MAINTAINING.md) for updating `tm-grammars`, adding languages, and resolving file-type conflicts.
+
+## Relationship with mokume
+
+[mokume](https://github.com/0froq/mokume) was the Tree-sitter side of the same idea, in another repository.
+Development on it is paused.
+The two sides use different tag systems and do not aim to match.
+
+The name nods to Shiki.
+The 式 comes from Shiki, and 式目 refers to a set of rules, entries.
+If suitable later, this side could be considered for donation to shikijs.
+That is not a decision now.
 
 ## License
 
