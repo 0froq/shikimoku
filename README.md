@@ -1,4 +1,4 @@
-# shikimoku
+# <img src="https://raw.githubusercontent.com/0froq/shikimoku/main/resources/icon.png" width="28" height="28" alt="shikimoku"> shikimoku
 
 <p align="center">
   <a href="https://marketplace.visualstudio.com/items?itemName=froQ.shikimoku"><img src="https://badgen.net/vs-marketplace/v/froQ.shikimoku?color=333333&labelColor=cccccc" alt="VS Code Marketplace"></a>
