@@ -1,0 +1,2401 @@
+[
+  {
+    "name": "abap",
+    "id": "abap",
+    "aliases": ["ABAP"],
+    "extensions": [".abap"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "actionscript-3",
+    "id": "actionscript-3",
+    "aliases": ["ActionScript", "actionscript-3", "as3"],
+    "extensions": [".as"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ada",
+    "id": "ada",
+    "aliases": ["Ada"],
+    "extensions": [".ada", ".adb", ".adc", ".ads"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ahk",
+    "id": "ahk",
+    "aliases": ["AutoHotkey", "ahk", "ahk1"],
+    "extensions": [".ahk", ".ext", ".ah1", ".ahk1"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ahk2",
+    "id": "ahk2",
+    "aliases": ["AutoHotkey2", "ahk2"],
+    "extensions": [".ahk", ".ah2", ".ahk2"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "angular-html",
+    "id": "angular-html",
+    "aliases": ["Angular HTML", "angular-html"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "angular-ts",
+    "id": "angular-ts",
+    "aliases": ["Angular TypeScript", "angular-ts"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "apache",
+    "id": "apache",
+    "aliases": ["Apache Conf", "apache"],
+    "extensions": [".apacheconf", ".vhost"],
+    "filenames": [".htaccess", "apache2.conf", "httpd.conf"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "apex",
+    "id": "apex",
+    "aliases": ["Apex"],
+    "extensions": [".cls", ".apex", ".trigger"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "apl",
+    "id": "apl",
+    "aliases": ["APL"],
+    "extensions": [
+      ".dyalog",
+      ".dyapp",
+      ".apl",
+      ".aplf",
+      ".aplo",
+      ".aplc",
+      ".apli",
+      ".apln",
+      ".apla",
+      ".mipage"
+    ],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "[⌶-⍺]|^\\#!.*(?:\\s|\\/|(?<=!)\\b)(?:gnu[-._]?apl|aplx?|dyalog)(?:$|\\s)|-\\*-(?:\\s*(?=[^:;\\s]+\\s*-\\*-)|(?:.*?[;\\s]|(?<=-\\*-))mode\\s*:\\s*)apl(?=[\\s;]|(?<![-*])-\\*-).*?-\\*-|(?:(?:\\s|^)vi(?:m[<=>]?\\d+|m)?|\\sex)(?=:(?=\\s*set?\\s[^\\n:]+:)|:(?!\\s* set?\\s))(?:(?:\\s|\\s*:\\s*)\\w*(?:\\s*=(?:[^\\n\\\\\\s]|\\\\.)*)?)*[\\s:](?:filetype|ft|syntax)\\s*=apl(?=\\s|:|$)"
+  },
+  {
+    "name": "applescript",
+    "id": "applescript",
+    "aliases": ["AppleScript"],
+    "extensions": [".applescript", ".scpt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ara",
+    "id": "ara",
+    "aliases": ["Ara"],
+    "extensions": [".ara"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "asciidoc",
+    "id": "asciidoc",
+    "aliases": ["AsciiDoc", "adoc"],
+    "extensions": [".adoc", ".ad", ".asciidoc", ".asc"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "asm",
+    "id": "asm",
+    "aliases": ["Assembly", "asm"],
+    "extensions": [".asm", ".nasm", ".yasm", ".inc", ".s"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "astro",
+    "id": "astro",
+    "aliases": ["Astro"],
+    "extensions": [".astro"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "awk",
+    "id": "awk",
+    "aliases": ["AWK"],
+    "extensions": [".awk"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ballerina",
+    "id": "ballerina",
+    "aliases": ["Ballerina"],
+    "extensions": [".bal"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "bat",
+    "id": "bat",
+    "aliases": ["Batch", "bat"],
+    "extensions": [".bat", ".cmd"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "beancount",
+    "id": "beancount",
+    "aliases": ["Beancount"],
+    "extensions": [".beancount", ".bean"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "berry",
+    "id": "berry",
+    "aliases": ["Berry", "be"],
+    "extensions": [".be"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "bibtex",
+    "id": "bibtex",
+    "aliases": ["BibTeX", "bibtex"],
+    "extensions": [".bib"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "bicep",
+    "id": "bicep",
+    "aliases": ["Bicep"],
+    "extensions": [".bicep", ".bicepparam"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "bird2",
+    "id": "bird2",
+    "aliases": ["BIRD2 Configuration", "bird2", "bird"],
+    "extensions": [],
+    "filenames": ["bird.conf"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "blade",
+    "id": "blade",
+    "aliases": ["Blade"],
+    "extensions": [".blade.php"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "bsl",
+    "id": "bsl",
+    "aliases": ["1C (Enterprise)", "bsl", "1c"],
+    "extensions": [".bsl", ".os"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "c",
+    "id": "c",
+    "aliases": ["C", "c"],
+    "extensions": [".c", ".i"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "c3",
+    "id": "c3",
+    "aliases": ["C3"],
+    "extensions": [".c3", ".c3i", ".c3t"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cadence",
+    "id": "cadence",
+    "aliases": ["Cadence", "cdc"],
+    "extensions": [".cdc"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cairo",
+    "id": "cairo",
+    "aliases": ["Cairo"],
+    "extensions": [".cairo"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "chapel",
+    "id": "chapel",
+    "aliases": ["Chapel", "chpl"],
+    "extensions": [".chpl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "clarity",
+    "id": "clarity",
+    "aliases": ["Clarity"],
+    "extensions": [".clar"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "clojure",
+    "id": "clojure",
+    "aliases": ["Clojure", "clojure"],
+    "extensions": [".clj", ".cljs", ".cljc", ".cljx", ".clojure", ".edn"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cmake",
+    "id": "cmake",
+    "aliases": ["CMake"],
+    "extensions": [".cmake"],
+    "filenames": ["CMakeLists.txt", "CMakeCache.txt"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cobol",
+    "id": "cobol",
+    "aliases": ["COBOL"],
+    "extensions": [
+      ".cbl",
+      ".cobol",
+      ".cblsrce",
+      ".cblcpy",
+      ".pdv",
+      ".cpy",
+      ".copybook",
+      ".cobcopy",
+      ".fd",
+      ".sel",
+      ".scb",
+      ".spb",
+      ".scbl",
+      ".cob",
+      ".dds",
+      ".def",
+      ".src",
+      ".ss",
+      ".wks",
+      ".bib",
+      ".pco",
+      ".eco",
+      ".COBOL",
+      ".CBL",
+      ".CBLSRCE",
+      ".CBLCPY",
+      ".PDV",
+      ".CPY",
+      ".COPYBOOK",
+      ".COBCOPY",
+      ".FD",
+      ".SEL",
+      ".SCB",
+      ".SPB",
+      ".SCBL",
+      ".COB",
+      ".DDS",
+      ".DEF",
+      ".SRC",
+      ".SS",
+      ".WKS",
+      ".BIB",
+      ".PCO",
+      ".ECO"
+    ],
+    "filenames": ["SQLCA"],
+    "filenamePatterns": [],
+    "firstLine": ".*(\\$[sS][eE][tT]|[pP][rR][oO][gG][rR][aA][mM]\\-[iI][dD]|[iI][dD][eE][nN][tT][iI][fF][iI][cC][aA][tT][iI][oO][nN]|\\*.[mM][iI][cC][rR][oO]).*"
+  },
+  {
+    "name": "codeowners",
+    "id": "codeowners",
+    "aliases": ["CODEOWNERS"],
+    "extensions": [],
+    "filenames": ["CODEOWNERS"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "codeql",
+    "id": "codeql",
+    "aliases": ["CodeQL", "ql"],
+    "extensions": [".ql", ".qll"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "coffee",
+    "id": "coffeescript",
+    "aliases": ["CoffeeScript", "coffeescript", "coffee"],
+    "extensions": [".coffee", ".cson", ".iced"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "common-lisp",
+    "id": "common-lisp",
+    "aliases": ["Common Lisp", "common-lisp", "lisp"],
+    "extensions": [".lisp", ".lsp", ".l", ".cl", ".asd", ".asdf"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "coq",
+    "id": "coq",
+    "aliases": ["Rocq", "coq"],
+    "extensions": [".v"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cpp",
+    "id": "cpp",
+    "aliases": ["C++", "Cpp", "cpp"],
+    "extensions": [
+      ".cpp",
+      ".cppm",
+      ".cc",
+      ".ccm",
+      ".cxx",
+      ".cxxm",
+      ".c++",
+      ".c++m",
+      ".hpp",
+      ".hh",
+      ".hxx",
+      ".h++",
+      ".h",
+      ".ii",
+      ".ino",
+      ".inl",
+      ".ipp",
+      ".ixx",
+      ".mpp",
+      ".mxx",
+      ".tpp",
+      ".txx",
+      ".hpp.in",
+      ".h.in"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "crystal",
+    "id": "crystal",
+    "aliases": ["Crystal"],
+    "extensions": [".cr"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "csharp",
+    "id": "csharp",
+    "aliases": ["C#", "csharp"],
+    "extensions": [".cs", ".csx", ".cake"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "css",
+    "id": "css",
+    "aliases": ["CSS", "css"],
+    "extensions": [".css"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "csv",
+    "id": "csv",
+    "aliases": ["CSV"],
+    "extensions": [".csv"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cue",
+    "id": "cue",
+    "aliases": ["CUE"],
+    "extensions": [".cue"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "cypher",
+    "id": "cypher",
+    "aliases": ["Cypher", "cql"],
+    "extensions": [".cypher", ".cql", ".cy", ".cyp"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "d",
+    "id": "d",
+    "aliases": ["D"],
+    "extensions": [".d", ".di"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*(dub|rdmd)"
+  },
+  {
+    "name": "dart",
+    "id": "dart",
+    "aliases": ["Dart"],
+    "extensions": [".dart"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "dax",
+    "id": "dax",
+    "aliases": ["DAX"],
+    "extensions": [".dax"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "desktop",
+    "id": "desktop",
+    "aliases": ["Desktop"],
+    "extensions": [".desktop", ".theme"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^\\[Desktop Entry\\]"
+  },
+  {
+    "name": "diff",
+    "id": "diff",
+    "aliases": ["Diff", "diff"],
+    "extensions": [".diff", ".patch", ".rej"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "docker",
+    "id": "dockerfile",
+    "aliases": ["Docker", "Dockerfile", "Containerfile"],
+    "extensions": [".dockerfile", ".containerfile"],
+    "filenames": ["Dockerfile", "Containerfile"],
+    "filenamePatterns": ["Dockerfile.*", "Containerfile.*"]
+  },
+  {
+    "name": "dotenv",
+    "id": "dotenv",
+    "aliases": ["Dotenv"],
+    "extensions": [".env"],
+    "filenames": [".env", ".flaskenv", "user-dirs.dirs"],
+    "filenamePatterns": [".env.*"]
+  },
+  {
+    "name": "dream-maker",
+    "id": "dream-maker",
+    "aliases": ["Dream Maker", "dream-maker"],
+    "extensions": [".dm", ".dme", ".dmm"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "edge",
+    "id": "edge",
+    "aliases": ["Edge"],
+    "extensions": [".edge"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "elixir",
+    "id": "elixir",
+    "aliases": ["Elixir"],
+    "extensions": [".ex", ".exs"],
+    "filenames": ["mix.lock"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "elm",
+    "id": "elm",
+    "aliases": ["Elm"],
+    "extensions": [".elm"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "emacs-lisp",
+    "id": "emacs-lisp",
+    "aliases": ["Emacs Lisp", "emacs-lisp", "elisp"],
+    "extensions": [".el", ".eld", ".emacs", ".emacs.desktop"],
+    "filenames": [
+      ".abbrev_defs",
+      ".emacs",
+      ".emacs.desktop",
+      ".gnus",
+      ".spacemacs",
+      ".viper",
+      "Cask",
+      "Eask",
+      "Project.ede",
+      "_emacs",
+      "abbrev_defs"
+    ],
+    "filenamePatterns": []
+  },
+  {
+    "name": "erb",
+    "id": "erb",
+    "aliases": ["ERB"],
+    "extensions": [".erb", ".erb.deface", ".rhtml"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "erlang",
+    "id": "erlang",
+    "aliases": ["Erlang", "erl"],
+    "extensions": [".erl", ".escript", ".es", ".hrl", ".xrl", ".yrl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "fennel",
+    "id": "fennel",
+    "aliases": ["Fennel"],
+    "extensions": [".fnl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "fish",
+    "id": "fish",
+    "aliases": ["Fish"],
+    "extensions": [".fish"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/.*\\bfish\\b"
+  },
+  {
+    "name": "fluent",
+    "id": "fluent",
+    "aliases": ["Fluent", "ftl"],
+    "extensions": [".ftl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "fortran-fixed-form",
+    "id": "fortran-fixed-form",
+    "aliases": ["Fortran (Fixed Form)", "fortran-fixed-form", "f", "for", "f77"],
+    "extensions": [".f", ".F", ".f77", ".F77", ".for", ".FOR"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "fortran-free-form",
+    "id": "fortran-free-form",
+    "aliases": ["Fortran (Free Form)", "fortran-free-form", "f90", "f95", "f03", "f08", "f18"],
+    "extensions": [
+      ".f90",
+      ".F90",
+      ".f95",
+      ".F95",
+      ".f03",
+      ".F03",
+      ".f08",
+      ".F08",
+      ".f18",
+      ".F18",
+      ".fpp",
+      ".FPP",
+      ".pf",
+      ".PF",
+      ".fypp",
+      ".FYPP"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "fsharp",
+    "id": "fsharp",
+    "aliases": ["F#", "FSharp", "fsharp"],
+    "extensions": [".fs", ".fsi", ".fsx", ".fsscript"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gdresource",
+    "id": "gdresource",
+    "aliases": ["GDResource", "tscn", "tres"],
+    "extensions": [".godot", ".tres", ".tscn", ".import", ".gdns", ".gdnlib"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gdscript",
+    "id": "gdscript",
+    "aliases": ["GDScript", "gd"],
+    "extensions": [".gd"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gdshader",
+    "id": "gdshader",
+    "aliases": ["GDShader"],
+    "extensions": [".gdshader", ".gdshaderinc"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "genie",
+    "id": "genie",
+    "aliases": ["Genie"],
+    "extensions": [".gs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gherkin",
+    "id": "gherkin",
+    "aliases": ["Gherkin"],
+    "extensions": [".feature", ".testcase"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "git-commit",
+    "id": "git-commit",
+    "aliases": ["Git Commit Message", "git-commit"],
+    "extensions": [],
+    "filenames": ["COMMIT_EDITMSG", "MERGE_MSG"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "git-rebase",
+    "id": "git-rebase",
+    "aliases": ["Git Rebase Message", "git-rebase"],
+    "extensions": [],
+    "filenames": ["git-rebase-todo"],
+    "filenamePatterns": ["**/rebase-merge/done"]
+  },
+  {
+    "name": "gleam",
+    "id": "gleam",
+    "aliases": ["Gleam"],
+    "extensions": [".gleam"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "glimmer-js",
+    "id": "glimmer-js",
+    "aliases": ["Glimmer JS", "glimmer-js", "gjs"],
+    "extensions": [".gjs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "glimmer-ts",
+    "id": "glimmer-ts",
+    "aliases": ["Glimmer TS", "glimmer-ts", "gts"],
+    "extensions": [".gts"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "glsl",
+    "id": "glsl",
+    "aliases": ["GLSL"],
+    "extensions": [
+      ".glsl",
+      ".vert",
+      ".frag",
+      ".frg",
+      ".fs",
+      ".fsh",
+      ".fshader",
+      ".geo",
+      ".geom",
+      ".glslf",
+      ".glslv",
+      ".rchit",
+      ".rmiss",
+      ".shader",
+      ".tesc",
+      ".tese",
+      ".vs",
+      ".vsh",
+      ".vshader"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gn",
+    "id": "gn",
+    "aliases": ["GN"],
+    "extensions": [".gni", ".gn"],
+    "filenames": [".gn"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "gnuplot",
+    "id": "gnuplot",
+    "aliases": ["Gnuplot"],
+    "extensions": [".gp", ".plt", ".plot", ".gnuplot"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!/.*\\bgnuplot\\b"
+  },
+  {
+    "name": "go",
+    "id": "go",
+    "aliases": ["Go"],
+    "extensions": [".go"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "graphql",
+    "id": "graphql",
+    "aliases": ["GraphQL", "gql"],
+    "extensions": [".gql", ".graphql", ".graphqls"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "groovy",
+    "id": "groovy",
+    "aliases": ["Groovy", "groovy"],
+    "extensions": [".groovy", ".gvy", ".gradle", ".jenkinsfile", ".nf"],
+    "filenames": ["Jenkinsfile"],
+    "filenamePatterns": ["Jenkinsfile*"],
+    "firstLine": "^#!.*\\bgroovy\\b"
+  },
+  {
+    "name": "hack",
+    "id": "hack",
+    "aliases": ["Hack"],
+    "extensions": [".php", ".hh", ".hack"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^<\\?hh\\b.*|#!.*hhvm.*$"
+  },
+  {
+    "name": "haml",
+    "id": "haml",
+    "aliases": ["Ruby Haml", "haml"],
+    "extensions": [".haml"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "handlebars",
+    "id": "handlebars",
+    "aliases": ["Handlebars", "handlebars"],
+    "extensions": [".handlebars", ".hbs", ".hjs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "haskell",
+    "id": "haskell",
+    "aliases": ["Haskell", "hs"],
+    "extensions": [".hsig", ".hs-boot", ".hs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "haxe",
+    "id": "haxe",
+    "aliases": ["Haxe"],
+    "extensions": [".hx", ".hxsl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "hcl",
+    "id": "hcl",
+    "aliases": ["HashiCorp HCL", "hcl"],
+    "extensions": [".hcl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "hjson",
+    "id": "hjson",
+    "aliases": ["Hjson", "hjson"],
+    "extensions": [".hjson"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "hlsl",
+    "id": "hlsl",
+    "aliases": ["HLSL", "hlsl"],
+    "extensions": [".hlsl", ".hlsli", ".fx", ".fxh", ".vsh", ".psh", ".cginc", ".compute"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "html",
+    "id": "html",
+    "aliases": ["HTML", "htm", "html", "xhtml"],
+    "extensions": [
+      ".html",
+      ".htm",
+      ".shtml",
+      ".xhtml",
+      ".xht",
+      ".mdoc",
+      ".jsp",
+      ".asp",
+      ".aspx",
+      ".jshtm",
+      ".volt",
+      ".ejs",
+      ".rhtml"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "html-derivative",
+    "id": "html-derivative",
+    "aliases": ["HTML (Derivative)", "html-derivative"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "http",
+    "id": "http",
+    "aliases": ["HTTP"],
+    "extensions": [".http", ".rest"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^(GET|POST|PUT|DELETE|PATCH|HEAD|OPTIONS|CONNECT|TRACE|LOCK|UNLOCK|PROPFIND|PROPPATCH|COPY|MOVE|MKCOL|MKCALENDAR|ACL|SEARCH)\\s+(.*?)HTTP/[0-9\\.]+$"
+  },
+  {
+    "name": "hurl",
+    "id": "hurl",
+    "aliases": ["Hurl"],
+    "extensions": [".hurl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "hxml",
+    "id": "hxml",
+    "aliases": ["HXML"],
+    "extensions": [".hxml"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "hy",
+    "id": "hy",
+    "aliases": ["Hy"],
+    "extensions": [".hy"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "imba",
+    "id": "imba",
+    "aliases": ["Imba"],
+    "extensions": [".imba", ".imba2"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!/.*\\bimba[2-9.-]*\\b"
+  },
+  {
+    "name": "ini",
+    "id": "ini",
+    "aliases": ["Ini", "ini"],
+    "extensions": [".ini"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "java",
+    "id": "java",
+    "aliases": ["Java", "java"],
+    "extensions": [".java", ".jav"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "javascript",
+    "id": "javascript",
+    "aliases": ["JavaScript", "javascript", "js"],
+    "extensions": [".js", ".es6", ".mjs", ".cjs", ".pac"],
+    "filenames": ["jakefile"],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*\\bnode"
+  },
+  {
+    "name": "jinja",
+    "id": "jinja",
+    "aliases": ["Jinja", "jinja"],
+    "extensions": [".jinja", ".j2", ".jinja2"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "jison",
+    "id": "jison",
+    "aliases": ["Jison"],
+    "extensions": [".jison"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "json",
+    "id": "json",
+    "aliases": ["JSON", "json"],
+    "extensions": [
+      ".code-profile",
+      ".tsbuildinfo",
+      ".json",
+      ".bowerrc",
+      ".jscsrc",
+      ".webmanifest",
+      ".js.map",
+      ".css.map",
+      ".ts.map",
+      ".har",
+      ".jslintrc",
+      ".jsonld",
+      ".geojson",
+      ".ipynb",
+      ".vuerc"
+    ],
+    "filenames": ["composer.lock", ".watchmanconfig"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "json5",
+    "id": "json5",
+    "aliases": ["JSON5"],
+    "extensions": [".json5"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "jsonc",
+    "id": "jsonc",
+    "aliases": ["JSON with Comments"],
+    "extensions": [
+      ".code-workspace",
+      ".language-configuration.json",
+      ".icon-theme.json",
+      ".color-theme.json",
+      ".jsonc",
+      ".eslintrc",
+      ".eslintrc.json",
+      ".jsfmtrc",
+      ".jshintrc",
+      ".swcrc",
+      ".hintrc",
+      ".babelrc",
+      ".toolset.jsonc"
+    ],
+    "filenames": [
+      "settings.json",
+      "launch.json",
+      "tasks.json",
+      "mcp.json",
+      "keybindings.json",
+      "extensions.json",
+      "argv.json",
+      "profiles.json",
+      "devcontainer.json",
+      ".devcontainer.json",
+      "tsconfig.json",
+      "jsconfig.json",
+      "babel.config.json",
+      "bun.lock",
+      ".babelrc.json",
+      ".ember-cli",
+      "typedoc.json"
+    ],
+    "filenamePatterns": [
+      "tsconfig.*.json",
+      "jsconfig.*.json",
+      "tsconfig-*.json",
+      "jsconfig-*.json",
+      "**/.github/hooks/*.json"
+    ]
+  },
+  {
+    "name": "jsonl",
+    "id": "jsonl",
+    "aliases": ["JSON Lines"],
+    "extensions": [".jsonl", ".ndjson"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "jsonnet",
+    "id": "jsonnet",
+    "aliases": ["Jsonnet"],
+    "extensions": [".jsonnet", ".libsonnet"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "jssm",
+    "id": "jssm",
+    "aliases": ["JSSM", "jssm", "fsl"],
+    "extensions": [".jssm"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "jsx",
+    "id": "javascriptreact",
+    "aliases": ["JavaScript JSX", "JavaScript React", "jsx"],
+    "extensions": [".jsx"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "julia",
+    "id": "julia",
+    "aliases": ["Julia", "julia"],
+    "extensions": [".jl"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/.*\\bjulia[0-9.-]*\\b"
+  },
+  {
+    "name": "just",
+    "id": "just",
+    "aliases": ["Just", "justfile"],
+    "extensions": [".just", ".justfile", ".Justfile"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "kdl",
+    "id": "kdl",
+    "aliases": ["KDL"],
+    "extensions": [".kdl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "kotlin",
+    "id": "kotlin",
+    "aliases": ["Kotlin", "kt", "kts"],
+    "extensions": [".kt", ".kts"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "kusto",
+    "id": "kusto",
+    "aliases": ["Kusto", "kql"],
+    "extensions": [".csl", ".kusto", ".kql"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "latex",
+    "id": "latex",
+    "aliases": ["LaTeX", "latex"],
+    "extensions": [".tex", ".ltx", ".ctx"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "lean",
+    "id": "lean",
+    "aliases": ["Lean 4", "lean", "lean4"],
+    "extensions": [".lean"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "less",
+    "id": "less",
+    "aliases": ["Less", "less"],
+    "extensions": [".less"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "liquid",
+    "id": "liquid",
+    "aliases": ["Liquid"],
+    "extensions": [".liquid"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "llvm",
+    "id": "llvm",
+    "aliases": ["LLVM IR", "llvm"],
+    "extensions": [".ll"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "log",
+    "id": "log",
+    "aliases": ["Log"],
+    "extensions": [".log", ".*.log.?"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "logo",
+    "id": "logo",
+    "aliases": ["Logo", "logo"],
+    "extensions": [".logo", ".lgo"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "lua",
+    "id": "lua",
+    "aliases": ["Lua", "lua"],
+    "extensions": [".lua"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "luau",
+    "id": "luau",
+    "aliases": ["Luau"],
+    "extensions": [".luau"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "make",
+    "id": "makefile",
+    "aliases": ["Makefile", "makefile"],
+    "extensions": [".mak", ".mk"],
+    "filenames": ["Makefile", "makefile", "GNUmakefile", "OCamlMakefile"],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/usr/bin/make"
+  },
+  {
+    "name": "markdown",
+    "id": "markdown",
+    "aliases": ["Markdown", "markdown"],
+    "extensions": [
+      ".copilotmd",
+      ".md",
+      ".mkd",
+      ".mkdn",
+      ".mdwn",
+      ".mdown",
+      ".markdown",
+      ".markdn",
+      ".mdtxt",
+      ".mdtext",
+      ".litcoffee",
+      ".ron",
+      ".ronn",
+      ".workbook"
+    ],
+    "filenames": [],
+    "filenamePatterns": ["**/.cursor/**/*.mdc"]
+  },
+  {
+    "name": "marko",
+    "id": "marko",
+    "aliases": ["Marko"],
+    "extensions": [".marko"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "matlab",
+    "id": "matlab",
+    "aliases": ["MATLAB"],
+    "extensions": [".matlab", ".m"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "mdc",
+    "id": "mdc",
+    "aliases": ["MDC"],
+    "extensions": [".mdc"],
+    "filenames": [],
+    "filenamePatterns": ["*.md", "*.mdc"]
+  },
+  {
+    "name": "mdx",
+    "id": "mdx",
+    "aliases": ["MDX"],
+    "extensions": [".mdx"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "mermaid",
+    "id": "mermaid",
+    "aliases": ["Mermaid", "mmd"],
+    "extensions": [".mmd"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "mipsasm",
+    "id": "mipsasm",
+    "aliases": ["MIPS Assembly", "mipsasm"],
+    "extensions": [".mips"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "mojo",
+    "id": "mojo",
+    "aliases": ["Mojo"],
+    "extensions": [".mojo", ".🔥"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "moonbit",
+    "id": "moonbit",
+    "aliases": ["MoonBit", "mbt", "mbti"],
+    "extensions": [".mbt"],
+    "filenames": ["moon.mod", "moon.pkg", "pkg.generated.mbti"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "move",
+    "id": "move",
+    "aliases": ["Move"],
+    "extensions": [".move"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "narrat",
+    "id": "narrat",
+    "aliases": ["Narrat Language", "narrat", "nar"],
+    "extensions": [".nar", ".narrat", ".rat"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "nextflow",
+    "id": "nextflow",
+    "aliases": ["Nextflow", "nf"],
+    "extensions": [".nf", ".nf.test"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*\\bnextflow\\b"
+  },
+  {
+    "name": "nextflow-groovy",
+    "id": "nextflow-groovy",
+    "aliases": ["Nextflow Groovy", "nextflow-groovy"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "nginx",
+    "id": "nginx",
+    "aliases": ["Nginx"],
+    "extensions": [
+      ".conf",
+      ".conf.default",
+      ".conf.template",
+      ".mime.types",
+      ".fastcgi_params",
+      ".scgi_params",
+      ".uwsgi_params"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "nim",
+    "id": "nim",
+    "aliases": ["Nim"],
+    "extensions": [".nim", ".nims", ".nim.cfg"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "nix",
+    "id": "nix",
+    "aliases": ["Nix"],
+    "extensions": [".nix"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "nsis",
+    "id": "nsis",
+    "aliases": ["NSIS"],
+    "extensions": [".nsi", ".nsh", ".bnsi", ".bnsh"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!/.*\\bmakensis\\b"
+  },
+  {
+    "name": "nushell",
+    "id": "nushell",
+    "aliases": ["nushell", "nu"],
+    "extensions": [".nu"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/?.*\\bnu\\b"
+  },
+  {
+    "name": "objective-c",
+    "id": "objective-c",
+    "aliases": ["Objective-C"],
+    "extensions": [".m"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "objective-cpp",
+    "id": "objective-cpp",
+    "aliases": ["Objective-C++"],
+    "extensions": [".mm"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ocaml",
+    "id": "ocaml",
+    "aliases": ["OCaml"],
+    "extensions": [".ml", ".mli"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "odin",
+    "id": "odin",
+    "aliases": ["Odin"],
+    "extensions": [".odin"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "openscad",
+    "id": "openscad",
+    "aliases": ["OpenSCAD", "scad"],
+    "extensions": [".scad"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "org",
+    "id": "org",
+    "aliases": ["Org Markup", "org"],
+    "extensions": [".org"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "pascal",
+    "id": "pascal",
+    "aliases": ["Pascal"],
+    "extensions": [".pas", ".p", ".dfm", ".fmx", ".dpr", ".dpk", ".lfm", ".lpr", ".ppr"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "perl",
+    "id": "perl",
+    "aliases": ["Perl", "perl"],
+    "extensions": [".pl", ".pm", ".pod", ".t", ".PL", ".psgi"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*\\bperl\\b"
+  },
+  {
+    "name": "php",
+    "id": "php",
+    "aliases": ["PHP", "php"],
+    "extensions": [".php", ".php4", ".php5", ".phtml", ".ctp"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/.*\\bphp\\b"
+  },
+  {
+    "name": "pkl",
+    "id": "pkl",
+    "aliases": ["Pkl"],
+    "extensions": [".pkl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "plsql",
+    "id": "plsql",
+    "aliases": ["PL/SQL", "plsql"],
+    "extensions": [
+      ".sql",
+      ".ddl",
+      ".dml",
+      ".pkh",
+      ".pks",
+      ".pkb",
+      ".pck",
+      ".pls",
+      ".plb",
+      ".bdy",
+      ".fnc",
+      ".idx",
+      ".mv",
+      ".prc",
+      ".prg",
+      ".sch",
+      ".seq",
+      ".spc",
+      ".syn",
+      ".tab",
+      ".tbl",
+      ".tbp",
+      ".tps",
+      ".trg",
+      ".typ",
+      ".vw"
+    ],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "po",
+    "id": "po",
+    "aliases": ["Gettext PO", "po", "pot", "potx"],
+    "extensions": [".po", ".pot"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "polar",
+    "id": "polar",
+    "aliases": ["Polar"],
+    "extensions": [".polar"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "postcss",
+    "id": "postcss",
+    "aliases": ["PostCSS", "postcss"],
+    "extensions": [".pcss", ".postcss"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "powerquery",
+    "id": "powerquery",
+    "aliases": ["PowerQuery"],
+    "extensions": [".pq"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "powershell",
+    "id": "powershell",
+    "aliases": ["PowerShell", "powershell", "ps", "ps1", "pwsh"],
+    "extensions": [".ps1", ".psm1", ".psd1", ".pssc", ".psrc"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/.*\\bpwsh\\b"
+  },
+  {
+    "name": "prisma",
+    "id": "prisma",
+    "aliases": ["Prisma"],
+    "extensions": [".prisma"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "prolog",
+    "id": "prolog",
+    "aliases": ["Prolog"],
+    "extensions": [".pl", ".pro", ".prolog", ".plt", ".ecl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "proto",
+    "id": "proto",
+    "aliases": ["Protocol Buffer 3", "proto", "protobuf"],
+    "extensions": [".proto"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "pug",
+    "id": "jade",
+    "aliases": ["Pug", "Jade", "jade"],
+    "extensions": [".pug", ".jade"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "puppet",
+    "id": "puppet",
+    "aliases": ["Puppet"],
+    "extensions": [".pp", ".epp"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "purescript",
+    "id": "purescript",
+    "aliases": ["PureScript"],
+    "extensions": [".purs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "python",
+    "id": "python",
+    "aliases": ["Python", "py"],
+    "extensions": [".py", ".rpy", ".pyw", ".cpy", ".gyp", ".gypi", ".pyi", ".ipy", ".pyt"],
+    "filenames": ["SConstruct", "SConscript"],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/?.*\\bpython[0-9.-]*\\b"
+  },
+  {
+    "name": "qml",
+    "id": "qml",
+    "aliases": ["QML"],
+    "extensions": [".qml"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "qmldir",
+    "id": "qmldir",
+    "aliases": ["QML Directory", "qmldir"],
+    "extensions": [],
+    "filenames": ["qmldir"],
+    "filenamePatterns": []
+  },
+  {
+    "name": "qss",
+    "id": "qss",
+    "aliases": ["Qt Style Sheets", "qss"],
+    "extensions": [".qss"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "r",
+    "id": "r",
+    "aliases": ["R", "r"],
+    "extensions": [".R", ".Rhistory", ".Rprofile", ".rt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "racket",
+    "id": "racket",
+    "aliases": ["Racket"],
+    "extensions": [".rkt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "raku",
+    "id": "raku",
+    "aliases": ["Raku", "Perl6", "perl6"],
+    "extensions": [".raku", ".rakumod", ".rakutest", ".rakudoc", ".nqp", ".p6", ".pl6", ".pm6"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "(^#!.*\\bperl6\\b)|use\\s+v6|raku|=begin\\spod|my\\sclass"
+  },
+  {
+    "name": "razor",
+    "id": "razor",
+    "aliases": ["Razor", "razor"],
+    "extensions": [".cshtml", ".razor"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "rbs",
+    "id": "rbs",
+    "aliases": ["RBS", "ruby-signature"],
+    "extensions": [".rbs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "reg",
+    "id": "reg",
+    "aliases": ["Windows Registry Script", "reg"],
+    "extensions": [".reg", ".REG"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "regexp",
+    "id": "regexp",
+    "aliases": ["RegExp", "regex"],
+    "extensions": [".regexp", ".regex"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "rel",
+    "id": "rel",
+    "aliases": ["Rel"],
+    "extensions": [".rel", ".delve"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "riscv",
+    "id": "riscv",
+    "aliases": ["RISC-V", "riscv"],
+    "extensions": [".S", ".s", ".riscv", ".asm"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ron",
+    "id": "ron",
+    "aliases": ["RON"],
+    "extensions": [".ron"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "rosmsg",
+    "id": "rosmsg",
+    "aliases": ["ROS Interface", "rosmsg"],
+    "extensions": [".msg", ".action", ".srv"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "rst",
+    "id": "restructuredtext",
+    "aliases": ["reStructuredText"],
+    "extensions": [".rst"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ruby",
+    "id": "ruby",
+    "aliases": ["Ruby", "rb"],
+    "extensions": [".rb", ".rbx", ".rjs", ".gemspec", ".rake", ".ru", ".erb", ".podspec", ".rbi"],
+    "filenames": [
+      "rakefile",
+      "gemfile",
+      "guardfile",
+      "podfile",
+      "capfile",
+      "cheffile",
+      "hobofile",
+      "vagrantfile",
+      "appraisals",
+      "rantfile",
+      "berksfile",
+      "berksfile.lock",
+      "thorfile",
+      "puppetfile",
+      "dangerfile",
+      "brewfile",
+      "fastfile",
+      "appfile",
+      "deliverfile",
+      "matchfile",
+      "scanfile",
+      "snapfile",
+      "gymfile"
+    ],
+    "filenamePatterns": [],
+    "firstLine": "^#!\\s*/.*\\bruby\\b"
+  },
+  {
+    "name": "rust",
+    "id": "rust",
+    "aliases": ["Rust", "rust"],
+    "extensions": [".rs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "sas",
+    "id": "sas",
+    "aliases": ["SAS"],
+    "extensions": [".sas"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "sass",
+    "id": "sass",
+    "aliases": ["Sass"],
+    "extensions": [".sass", ".sass.erb"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "scala",
+    "id": "scala",
+    "aliases": ["Scala"],
+    "extensions": [".scala", ".sbt", ".sc", ".mill"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "scheme",
+    "id": "scheme",
+    "aliases": ["Scheme"],
+    "extensions": [".scm", ".ss", ".sch", ".rkt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "scss",
+    "id": "scss",
+    "aliases": ["SCSS", "scss"],
+    "extensions": [".scss"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "sdbl",
+    "id": "sdbl",
+    "aliases": ["1C (Query)", "sdbl", "1c-query"],
+    "extensions": [".sdbl", ".query"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "shaderlab",
+    "id": "shaderlab",
+    "aliases": ["ShaderLab", "shaderlab"],
+    "extensions": [".shader"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "shellscript",
+    "id": "shellscript",
+    "aliases": ["Shell Script", "shellscript", "bash", "fish", "sh", "zsh", "ksh", "csh"],
+    "extensions": [
+      ".sh",
+      ".bash",
+      ".bashrc",
+      ".bash_aliases",
+      ".bash_profile",
+      ".bash_login",
+      ".ebuild",
+      ".eclass",
+      ".profile",
+      ".bash_logout",
+      ".xprofile",
+      ".xsession",
+      ".xsessionrc",
+      ".Xsession",
+      ".zsh",
+      ".zshrc",
+      ".zprofile",
+      ".zlogin",
+      ".zlogout",
+      ".zshenv",
+      ".zsh-theme",
+      ".fish",
+      ".ksh",
+      ".csh",
+      ".cshrc",
+      ".tcshrc",
+      ".yashrc",
+      ".yash_profile"
+    ],
+    "filenames": [
+      "APKBUILD",
+      "PKGBUILD",
+      ".envrc",
+      ".hushlogin",
+      "zshrc",
+      "zshenv",
+      "zlogin",
+      "zprofile",
+      "zlogout",
+      "bashrc_Apple_Terminal",
+      "zshrc_Apple_Terminal"
+    ],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*\\b(bash|fish|zsh|sh|ksh|dtksh|pdksh|mksh|ash|dash|yash|sh|csh|jcsh|tcsh|itcsh).*|^#\\s*-\\*-[^*]*mode:\\s*shell-script[^*]*-\\*-"
+  },
+  {
+    "name": "shellsession",
+    "id": "shellsession",
+    "aliases": ["Shell Session", "shellsession", "console"],
+    "extensions": [".sh-session"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "smalltalk",
+    "id": "smalltalk",
+    "aliases": ["GNU Smalltalk", "smalltalk"],
+    "extensions": [".st", ".gst"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "smithy",
+    "id": "smithy",
+    "aliases": ["Smithy"],
+    "extensions": [".smithy"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "solidity",
+    "id": "solidity",
+    "aliases": ["Solidity"],
+    "extensions": [".sol", ".s.sol", ".t.sol"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "soy",
+    "id": "soy",
+    "aliases": ["Closure Templates", "soy", "closure-templates"],
+    "extensions": [".soy"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "sparql",
+    "id": "sparql",
+    "aliases": ["SPARQL"],
+    "extensions": [".rq", ".sparql", ".sq"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "splunk",
+    "id": "splunk",
+    "aliases": ["Splunk Query Language", "splunk", "spl"],
+    "extensions": [".spl", ".splunk"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "sql",
+    "id": "sql",
+    "aliases": ["MS SQL", "T-SQL"],
+    "extensions": [".sql", ".dsql"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ssh-config",
+    "id": "ssh-config",
+    "aliases": ["SSH Config", "ssh-config"],
+    "extensions": [],
+    "filenames": [
+      "ssh-config",
+      "ssh_config",
+      "sshconfig",
+      "sshconfig.snip",
+      "sshd-config",
+      "sshd_config"
+    ],
+    "filenamePatterns": []
+  },
+  {
+    "name": "stata",
+    "id": "stata",
+    "aliases": ["Stata"],
+    "extensions": [".do", ".ado", ".mata"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "stylus",
+    "id": "stylus",
+    "aliases": ["Stylus", "styl"],
+    "extensions": [".styl", ".stylus"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "surrealql",
+    "id": "surrealql",
+    "aliases": ["SurrealQL", "surql"],
+    "extensions": [".surql", ".surrealql"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "svelte",
+    "id": "svelte",
+    "aliases": ["Svelte"],
+    "extensions": [".svelte"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "swift",
+    "id": "swift",
+    "aliases": ["Swift", "swift"],
+    "extensions": [".swift"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "system-verilog",
+    "id": "system-verilog",
+    "aliases": ["SystemVerilog", "system-verilog"],
+    "extensions": [".sv", ".svh", ".SV"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "systemd",
+    "id": "systemd",
+    "aliases": ["Systemd Units", "systemd"],
+    "extensions": [
+      ".container",
+      ".volume",
+      ".kube",
+      ".image",
+      ".pod",
+      ".build",
+      ".link",
+      ".dnssd",
+      ".netdev",
+      ".network",
+      ".nspawn",
+      ".service",
+      ".service.in",
+      ".socket",
+      ".device",
+      ".mount",
+      ".automount",
+      ".swap",
+      ".target",
+      ".path",
+      ".timer",
+      ".snapshot",
+      ".slice",
+      ".scope"
+    ],
+    "filenames": [],
+    "filenamePatterns": [
+      "**/systemd/*.conf",
+      "**/systemd/*.conf.d/*.conf",
+      "**/*.{service,slice,scope}.d/*.conf",
+      "**/{repart,sysupdate}.d/*.conf",
+      "**/sysupdate.d/*.feature"
+    ],
+    "firstLine": "^\\[(Unit|Install)\\]"
+  },
+  {
+    "name": "talonscript",
+    "id": "talonscript",
+    "aliases": ["TalonScript", "talon"],
+    "extensions": [".talon"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "tasl",
+    "id": "tasl",
+    "aliases": ["Tasl"],
+    "extensions": [".tasl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "tcl",
+    "id": "tcl",
+    "aliases": ["Tcl"],
+    "extensions": [".tcl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "templ",
+    "id": "templ",
+    "aliases": ["Templ"],
+    "extensions": [".templ"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "terraform",
+    "id": "terraform",
+    "aliases": ["Terraform", "tf", "tfvars"],
+    "extensions": [".tf", ".tfvars"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "tex",
+    "id": "tex",
+    "aliases": ["TeX", "tex"],
+    "extensions": [".sty", ".cls", ".bbx", ".cbx"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "toml",
+    "id": "toml",
+    "aliases": ["TOML"],
+    "extensions": [".toml", ".toml.example"],
+    "filenames": [
+      "Cargo.lock",
+      "Cargo.toml.orig",
+      "Gopkg.lock",
+      "Pipfile",
+      "mise.local.lock",
+      "mise.lock",
+      "pdm.lock",
+      "poetry.lock",
+      "uv.lock"
+    ],
+    "filenamePatterns": []
+  },
+  {
+    "name": "ts-tags",
+    "id": "ts-tags",
+    "aliases": ["TypeScript with Tags", "ts-tags", "lit"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "tsv",
+    "id": "tsv",
+    "aliases": ["TSV"],
+    "extensions": [".tsv", ".tab"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "tsx",
+    "id": "typescriptreact",
+    "aliases": ["TypeScript JSX", "TypeScript React", "tsx"],
+    "extensions": [".tsx"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "turtle",
+    "id": "turtle",
+    "aliases": ["Turtle"],
+    "extensions": [".ttl", ".turtle", ".acl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "twig",
+    "id": "twig",
+    "aliases": ["Twig"],
+    "extensions": [".twig", ".html.twig"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "typescript",
+    "id": "typescript",
+    "aliases": ["TypeScript", "ts", "typescript"],
+    "extensions": [".ts", ".cts", ".mts"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!.*\\b(deno|bun|ts-node)\\b"
+  },
+  {
+    "name": "typespec",
+    "id": "typespec",
+    "aliases": ["TypeSpec", "tsp"],
+    "extensions": [".tsp"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "typst",
+    "id": "typst",
+    "aliases": ["Typst", "typ"],
+    "extensions": [".typ"],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#!/.*\\b(typst)[0-9.-]*\\b"
+  },
+  {
+    "name": "v",
+    "id": "v",
+    "aliases": ["V"],
+    "extensions": [".v", ".vsh"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vala",
+    "id": "vala",
+    "aliases": ["Vala"],
+    "extensions": [".vala", ".vapi"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vb",
+    "id": "vb",
+    "aliases": ["Visual Basic", "vb"],
+    "extensions": [".vb", ".brs", ".vbs", ".bas", ".vba"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "verilog",
+    "id": "verilog",
+    "aliases": ["Verilog"],
+    "extensions": [".v", ".vh", ".vl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vhdl",
+    "id": "vhdl",
+    "aliases": ["VHDL"],
+    "extensions": [".vhd", ".vhdl", ".vho", ".vht"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "viml",
+    "id": "viml",
+    "aliases": ["Vim Script", "viml", "vim", "vimscript"],
+    "extensions": [".vim", ".vimrc", ".gvim", ".ideavim"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vue",
+    "id": "vue",
+    "aliases": ["Vue"],
+    "extensions": [".vue"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vue-html",
+    "id": "vue-html",
+    "aliases": ["Vue HTML", "vue-html"],
+    "extensions": [],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vue-vine",
+    "id": "vue-vine",
+    "aliases": ["Vue Vine", "vue-vine"],
+    "extensions": [".vine.ts"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "vyper",
+    "id": "vyper",
+    "aliases": ["Vyper", "vy"],
+    "extensions": [".vy", ".vyi"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wasm",
+    "id": "wasm",
+    "aliases": ["WebAssembly", "wasm", "wat"],
+    "extensions": [".wat", ".wast"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wenyan",
+    "id": "wenyan",
+    "aliases": ["Wenyan", "wenyan"],
+    "extensions": [".wy"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wgsl",
+    "id": "wgsl",
+    "aliases": ["WGSL"],
+    "extensions": [".wgsl"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wikitext",
+    "id": "wikitext",
+    "aliases": ["Wikitext", "mediawiki", "wiki"],
+    "extensions": [".wikitext", ".wt", ".mediawiki", ".mw", ".wiki"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wit",
+    "id": "wit",
+    "aliases": ["WebAssembly Interface Types", "wit"],
+    "extensions": [".wit"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "wolfram",
+    "id": "wolfram",
+    "aliases": ["Wolfram", "wl"],
+    "extensions": [".wl", ".m", ".wls", ".wlt", ".mt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "xml",
+    "id": "xml",
+    "aliases": ["XML", "xml"],
+    "extensions": [
+      ".xml",
+      ".xsd",
+      ".ascx",
+      ".atom",
+      ".axml",
+      ".axaml",
+      ".bpmn",
+      ".cpt",
+      ".csl",
+      ".csproj",
+      ".csproj.user",
+      ".dita",
+      ".ditamap",
+      ".dtd",
+      ".ent",
+      ".mod",
+      ".dtml",
+      ".fsproj",
+      ".fxml",
+      ".iml",
+      ".isml",
+      ".jmx",
+      ".launch",
+      ".menu",
+      ".mxml",
+      ".nuspec",
+      ".opml",
+      ".owl",
+      ".proj",
+      ".props",
+      ".pt",
+      ".publishsettings",
+      ".pubxml",
+      ".pubxml.user",
+      ".rbxlx",
+      ".rbxmx",
+      ".rdf",
+      ".rng",
+      ".rss",
+      ".shproj",
+      ".slnx",
+      ".storyboard",
+      ".svg",
+      ".targets",
+      ".tld",
+      ".tmx",
+      ".vbproj",
+      ".vbproj.user",
+      ".vcxproj",
+      ".vcxproj.filters",
+      ".wixproj",
+      ".wsdl",
+      ".wxi",
+      ".wxl",
+      ".wxs",
+      ".xaml",
+      ".xbl",
+      ".xib",
+      ".xlf",
+      ".xliff",
+      ".xpdl",
+      ".xul",
+      ".xoml"
+    ],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "(\\<\\?xml.*)|(\\<svg)|(\\<\\!doctype\\s+svg)"
+  },
+  {
+    "name": "xsl",
+    "id": "xsl",
+    "aliases": ["XSL", "xsl"],
+    "extensions": [".xsl", ".xslt"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "yaml",
+    "id": "yaml",
+    "aliases": ["YAML", "yaml"],
+    "extensions": [
+      ".yaml",
+      ".yml",
+      ".eyaml",
+      ".eyml",
+      ".cff",
+      ".yaml-tmlanguage",
+      ".yaml-tmpreferences",
+      ".yaml-tmtheme",
+      ".winget"
+    ],
+    "filenames": [],
+    "filenamePatterns": [],
+    "firstLine": "^#cloud-config"
+  },
+  {
+    "name": "zenscript",
+    "id": "zenscript",
+    "aliases": ["ZenScript"],
+    "extensions": [".zs"],
+    "filenames": [],
+    "filenamePatterns": []
+  },
+  {
+    "name": "zig",
+    "id": "zig",
+    "aliases": ["Zig"],
+    "extensions": [".zig", ".zon"],
+    "filenames": [],
+    "filenamePatterns": []
+  }
+]

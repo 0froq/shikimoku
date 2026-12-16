@@ -1,0 +1,17 @@
+.artideck/**
+.github/**
+.vite-hooks/**
+.vscode/**
+.gitignore
+AGENTS.md
+languages.json
+mise.toml
+node_modules/**
+pnpm-lock.yaml
+pnpm-workspace.yaml
+scripts/**
+tests/**
+tsconfig.json
+vite.config.ts
+**/*.ts
+*.log

@@ -170,6 +170,9 @@ catalogs:
     oxlint-flat-config:
       specifier: ^0.4.0
       version: 0.4.0
+    tm-grammars:
+      specifier: 1.32.22
+      version: 1.32.22
     typescript:
       specifier: ^6.0.3
       version: 6.0.3
@@ -187,6 +190,9 @@ importers:
       oxlint-flat-config:
         specifier: catalog:dev
         version: 0.4.0(oxlint@1.97.0(vite-plus@1.10.0(@types/node@24.19.5)(@vitest/ui@5.1.2)(typescript@6.0.3)))(vite-plus@1.10.0(@types/node@24.19.5)(@vitest/ui@5.1.2)(typescript@6.0.3))
+      tm-grammars:
+        specifier: catalog:dev
+        version: 1.32.22
       typescript:
         specifier: catalog:dev
         version: 6.0.3
@@ -1046,6 +1052,9 @@ packages:
     resolution: {integrity: sha512-r3yUlyWK2Y942xGPwo7OOb0Qsb6/XtFfcyZxbCbvHjhg5BsyjbWwaWIrubnOprzT22aJQo5JgC4ChRlg6AscgA==}
     engines: {node: '>=14.0.0'}
 
+  tm-grammars@1.32.22:
+    resolution: {integrity: sha512-VKWL+UiqlGqbGHonRbrBc0kkqDIHUUiVO/A2rBTBz5LBXKA8Fe2f34O1YiBI7ED37tTUlT3MGmLf9+0F/H4/Ww==}
+
   totalist@3.0.1:
     resolution: {integrity: sha512-sf4i37nQ2LBx4m3wB74y+ubopq6W/dIzXg0FDGjsYnZHVa1Da8FH853wlL2gtUhg+xJXjfk3kUZS3BRoQeoQBQ==}
     engines: {node: '>=6'}
@@ -1727,6 +1736,8 @@ snapshots:
   tinypool@2.2.0: {}
 
   tinyrainbow@3.2.1: {}
+
+  tm-grammars@1.32.22: {}
 
   totalist@3.0.1: {}
 
