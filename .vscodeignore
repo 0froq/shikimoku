@@ -4,6 +4,7 @@
 .vscode/**
 .gitignore
 AGENTS.md
+RELEASE.md
 docs/**
 languages.json
 mise.toml

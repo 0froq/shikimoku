@@ -57,6 +57,7 @@ pnpm test
 Do not edit `syntaxes/` or the generated `contributes` block by hand.
 
 See [`docs/MAINTAINING.md`](docs/MAINTAINING.md) for updating `tm-grammars`, adding languages, and resolving file-type conflicts.
+See [`RELEASE.md`](RELEASE.md) for the release runbook and Trusted Publishing setup.
 
 ## Relationship with mokume
 

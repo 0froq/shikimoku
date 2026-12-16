@@ -21,7 +21,7 @@ TextMate 一侧的语法合集。面向使用 TextMate 语法的编辑器，首�
 - 可编辑的源：`languages.json`、`scripts/`、`vite.config.ts`、`docs/`、`package.json` 的非 `contributes` 字段。不要手改 `syntaxes/` 和 `contributes`。
 - 文件类型冲突：同一个扩展名只留在一个语言上。VS Code 会采用 `contributes.languages` 里最后声明的那个语言，而 sync 按语法名排序输出；改动见 `docs/MAINTAINING.md` 和 git 历史。
 - 同步更新：`.github/workflows/update-tm-grammars.yml` 每周和手动触发时拉取新的 `tm-grammars` 版本，跑同步和检查，成功时开 PR，不自动合并。新语法缺元数据时 `pnpm sync` 会失败。
-- 发布：只发 VS Code Marketplace 和 Open VSX，两个都用 GitHub OIDC Trusted Publishing，不存 token。`pnpm release` 用 bumpp 改版本、提交 `build: release vX.Y.Z`、打 tag 并推送；`.github/workflows/release.yml` 校验版本、发布两边并生成 GitHub Release。publisher 和 Open VSX namespace 都是 `froQ`。
+- 发布：只发 VS Code Marketplace 和 Open VSX，两个都用 GitHub OIDC Trusted Publishing，不存 token。`pnpm release` 用 bumpp 改版本、提交 `build: release vX.Y.Z`、打 tag 并推送；`.github/workflows/release.yml` 校验版本、发布两边并生成 GitHub Release。publisher 和 Open VSX namespace 都是 `froQ`。完整流程和策略配置见 `RELEASE.md`。
 - 打包：`pnpm dlx @vscode/vsce package --no-dependencies --out shikimoku.vsix`。
 - License：本仓库代码 MIT，见 `LICENSE`。打包进来的语法文件保留上游 license，汇总在 `THIRD_PARTY_NOTICES.md`。
 - README 和 `docs/MAINTAINING.md`：英文。
