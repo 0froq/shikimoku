@@ -12,6 +12,9 @@
 shikimoku is a VS Code extension that adds syntax highlighting only.
 It packages the TextMate grammars from `tm-grammars`, so you get highlighting for 242 languages without installing each language extension or starting a language server.
 
+> [!NOTE]
+> shikimoku is not affiliated with Shiki (currently).
+
 ## Install
 
 - [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=froQ.shikimoku)
@@ -63,7 +66,7 @@ GitHub: [@0froq](https://github.com/0froq)
 
 ## Acknowledgements
 
-- [`tm-grammars`](https://github.com/shikijs/textmate-grammars-themes): bundled grammars and third-party notices.
+- Thank you to [Shiki](https://github.com/shikijs/shiki) for [`tm-grammars`](https://github.com/shikijs/textmate-grammars-themes), which supplies every grammar in this extension and its third-party notices.
 - The upstream TextMate grammar authors listed in `THIRD_PARTY_NOTICES.md`.
 
 ## Star History
