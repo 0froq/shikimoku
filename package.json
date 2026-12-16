@@ -1,0 +1,36 @@
+{
+  "name": "shikimoku",
+  "displayName": "shikimoku",
+  "version": "0.0.1",
+  "description": "A collection of TextMate grammars for VS Code.",
+  "categories": [
+    "Programming Languages"
+  ],
+  "license": "MIT",
+  "publisher": "0froq",
+  "type": "module",
+  "scripts": {
+    "lint": "vp lint",
+    "lint:fix": "vp lint --fix",
+    "fmt": "vp fmt",
+    "fmt:check": "vp fmt --check",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "check": "vp run lint && vp run fmt:check && vp run typecheck",
+    "prepare": "vp config"
+  },
+  "devDependencies": {
+    "@types/node": "catalog:dev",
+    "oxlint-flat-config": "catalog:dev",
+    "typescript": "catalog:dev",
+    "vite-plus": "catalog:dev"
+  },
+  "contributes": {
+    "languages": [],
+    "grammars": []
+  },
+  "engines": {
+    "node": "^24.21.0 || >=26.0.0",
+    "vscode": "^1.85.0"
+  },
+  "packageManager": "pnpm@12.11.2"
+}
