@@ -11,7 +11,7 @@
     "type": "git",
     "url": "https://github.com/0froq/shikimoku.git"
   },
-  "publisher": "0froq",
+  "publisher": "froQ",
   "type": "module",
   "scripts": {
     "lint": "vp lint",
