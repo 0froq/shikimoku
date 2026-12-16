@@ -1,7 +1,7 @@
 {
   "name": "shikimoku",
   "displayName": "shikimoku",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "A collection of TextMate grammars for VS Code.",
   "categories": [
     "Programming Languages"
