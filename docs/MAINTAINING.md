@@ -92,4 +92,13 @@ First-time Trusted Publishing setup, already done in the publisher accounts befo
 - Visual Studio Marketplace: publisher `froQ`, Trusted Publishing policy with Repository owner `0froq`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
 - Open VSX: namespace `froQ`, trusted publisher for `0froq/shikimoku`, workflow `release.yml`, environment empty.
 
+Open VSX registers trusted publishers per extension, so the extension has to exist before the trusted publisher can be added.
+Bootstrap it once with the current `0.0.1` version and an Open VSX personal access token, then register the trusted publisher for `froQ.shikimoku`:
+
+```bash
+OVSX_PAT=<token> pnpm dlx ovsx@1.5.0 publish --no-dependencies
+```
+
+The `0.0.1` bootstrap publish is only for creating the extension entry; real releases still go through the tag workflow.
+
 The extension is published under the `froQ` publisher. Do not republish an existing version; Marketplace rejects it. Bump the version and tag again for a fix.
