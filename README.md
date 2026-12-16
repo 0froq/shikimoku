@@ -1,17 +1,24 @@
 # shikimoku
 
+<p align="center">
+  <img src="https://badgen.net/badge/languages/242/333333?labelColor=cccccc" alt="Languages">
+  <a href="https://github.com/0froq/shikimoku/stargazers"><img src="https://badgen.net/github/stars/0froq/shikimoku?color=333333&labelColor=cccccc&icon=star" alt="Stars"></a>
+  <a href="LICENSE"><img src="https://badgen.net/badge/license/MIT/333333?labelColor=cccccc" alt="License"></a>
+</p>
+
 shikimoku is a VS Code extension that provides syntax highlighting only, for 242 languages, using the TextMate grammars collected by [`tm-grammars`](https://github.com/shikijs/textmate-grammars-themes).
 
 It provides no LSP, no language service, and no semantic highlighting.
-It ships no colors or themes. Colors come from the editor's color theme.
+It ships no colors or themes.
+Colors come from the editor's color theme.
 
 ## What it includes
 
 - 242 grammars from `tm-grammars`, plus its 18 injection grammars for embedded languages.
 - 234 languages are detected automatically from file extensions and file names.
-- 8 grammars have no automatic file association: `angular-html`, `angular-ts`, `coq`, `html-derivative`, `nextflow-groovy`, `ts-tags`, `v`, `vue-html`. Pick them with Change Language Mode when needed.
+- 8 grammars have no automatic file association: `angular-html`, `angular-ts`, `coq`, `html-derivative`, `nextflow-groovy`, `ts-tags`, `v`, `vue-html`.
+  Pick them with Change Language Mode when needed.
 - Declarative only: no `main`, no extension host process.
-- Bundled grammars keep their upstream licenses. See `THIRD_PARTY_NOTICES.md`.
 
 ## Why
 
@@ -24,7 +31,8 @@ Install this one package and you get the syntax tags for its languages, without 
 
 ## Install
 
-Not yet published to the VS Code Marketplace. Build and install a VSIX from a checkout:
+Not yet published to the VS Code Marketplace.
+Build and install a VSIX from a checkout:
 
 ```bash
 pnpm install
@@ -32,7 +40,7 @@ pnpm dlx @vscode/vsce package --no-dependencies --out shikimoku.vsix
 code --install-extension shikimoku.vsix
 ```
 
-## Development
+## Develop
 
 ```bash
 pnpm install
@@ -59,7 +67,29 @@ The 式 comes from Shiki, and 式目 refers to a set of rules, entries.
 If suitable later, this side could be considered for donation to shikijs.
 That is not a decision now.
 
+## Contributing
+
+Issues and pull requests are welcome.
+Grammar and metadata changes go through `languages.json`, `pnpm sync`, and `pnpm check`.
+
+## Contact
+
+Email: [sayhola@froq.me](mailto:sayhola@froq.me)
+GitHub: [@0froq](https://github.com/0froq)
+
+## Acknowledgements
+
+- [`tm-grammars`](https://github.com/shikijs/textmate-grammars-themes). The bundled grammar and injection files, and the third-party notices.
+- `tm-grammars` itself builds on the upstream TextMate grammars listed per file in `THIRD_PARTY_NOTICES.md`.
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/chart?repos=0froq/shikimoku&type=date&legend=bottom-right)](https://www.star-history.com/?repos=0froq%2Fshikimoku&type=date)
+
 ## License
 
 MIT. See `LICENSE`.
-The bundled grammars keep their upstream licenses. See `THIRD_PARTY_NOTICES.md`.
+
+These parts keep their own licenses:
+
+- `syntaxes/` and `THIRD_PARTY_NOTICES.md` contain the TextMate grammar files and their notices, under the upstream licenses listed there.
