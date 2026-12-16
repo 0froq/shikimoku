@@ -1,29 +1,47 @@
 # shikimoku
 
-shikimoku（式目）是 TextMate 一侧的语法合集。
+shikimoku is the TextMate-side grammar collection.
 
-它复用成熟或官方的 TextMate 语法，只做解析，并给代码节点打上 TextMate 标签。不提供 LSP，不带语言服务，也不带颜色。颜色由编辑器的颜色主题决定。
+It reuses mature or official TextMate grammars, only parses, and tags code nodes with TextMate scopes.
+It provides no LSP, no language service, and no colors.
+Colors come from the editor's color theme.
 
-## 为什么做
+## Why
 
-只想看代码时，不需要启动语言服务。但有些语言的语法高亮跟着完整的语言工具一起安装。只想要高亮，也得装上整包。不同语言还要分别寻找。
+When you only want to read code, you do not need to start a language service.
+But for some languages, syntax highlighting ships with the full language tool, so getting highlighting means installing the whole package.
+Different languages also have to be found one by one.
 
-shikimoku 把这些语法收在一起。装上这一份，就能得到其中各语言的语法标签，不必为每种语言单独找一份高亮，也不必把对应的语言服务装进来。
+shikimoku collects these grammars in one place.
+Install this one package and you get the syntax tags for its languages, without finding a grammar for each language or installing the matching language service.
 
-## 方向
+## Direction
 
-面向使用 TextMate 语法的编辑器，首先是 VS Code。
+Targets editors that use TextMate grammars, starting with VS Code.
 
-语法来源可以基于 `tm-grammars`。它只收集和规范化 TextMate 语法，不含主题和颜色，本身也不是编辑器插件。shikimoku 要做的是把这类语法变成编辑器能用的合集：声明语言和文件类型，但不启动扩展进程，也不附带主题。
+Grammar sources can be based on `tm-grammars`.
+It only collects and normalizes TextMate grammars, contains no themes or colors, and is not an editor extension itself.
+shikimoku turns such grammars into a collection editors can use: it declares languages and file types, but starts no extension process and ships no themes.
 
-有的语言依赖嵌入语言和注入规则。丢掉这些，高亮就会和该语言官方的高亮不一致。怎么保留，留到技术讨论。
+Some languages depend on embedded languages and injection rules.
+Dropping them would make highlighting differ from that language's official highlighting.
+How to keep them is left for technical discussion.
 
-语义高亮不做。
+Semantic highlighting is out of scope.
 
-## 和 mokume 的关系
+## Relationship with mokume
 
-[mokume](https://github.com/0froq/mokume) 是同一理念的 Tree-sitter 一侧，在另一个仓库。两边的标签体系不同，不追求一致。共同理念另有一份统一文档。
+[mokume](https://github.com/0froq/mokume) is the Tree-sitter side of the same idea, in another repository.
+The two sides use different tag systems and do not aim to match.
+Both share the same philosophy.
 
-名字致敬 Shiki。「式」来自 Shiki，式目指一套规则的条目。以后如果合适，这一侧可以考虑捐给 shikijs。这不是现在的决定。
+The name nods to Shiki.
+The 式 comes from Shiki, and 式目 refers to a set of rules, entries.
+If suitable later, this side could be considered for donation to shikijs.
+That is not a decision now.
 
-语言清单、同步方式、打包和发布，都还没有讨论。
+The language list, sync method, packaging, and release are still to be decided.
+
+## License
+
+MIT. See `LICENSE`.
