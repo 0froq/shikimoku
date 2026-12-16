@@ -31,13 +31,15 @@ Install this one package and you get the syntax tags for its languages, without 
 
 ## Install
 
-Not yet published to the VS Code Marketplace.
-Build and install a VSIX from a checkout:
+Install from the Visual Studio Marketplace or Open VSX:
+
+- [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=froQ.shikimoku)
+- [Open VSX](https://open-vsx.org/extension/froQ/shikimoku)
+
+Or from the command line:
 
 ```bash
-pnpm install
-pnpm dlx @vscode/vsce package --no-dependencies --out shikimoku.vsix
-code --install-extension shikimoku.vsix
+code --install-extension froQ.shikimoku
 ```
 
 ## Develop
