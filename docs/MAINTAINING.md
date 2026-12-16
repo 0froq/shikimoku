@@ -73,4 +73,23 @@ pnpm dlx @vscode/vsce package --no-dependencies --out shikimoku.vsix
 
 ## Releasing
 
-Releasing is not configured yet. When it is, `vsce publish` publishes to the VS Code Marketplace, and `ovsx publish` can publish the same VSIX to Open VSX.
+Releases are tag-driven through `.github/workflows/release.yml`:
+
+1. Make sure `main` is clean and `pnpm check` and `pnpm test` pass.
+2. Bump the version and push the release commit and tag:
+
+   ```bash
+   pnpm release
+   ```
+
+   This uses `bumpp` to update `package.json`, commit as `build: release vX.Y.Z`, tag `vX.Y.Z`, and push both.
+
+3. The workflow runs on the tag, checks that the tag matches `package.json`, publishes to the VS Code Marketplace with `vsce publish --oidc`, publishes to Open VSX with `ovsx publish --trusted-publishing`, and creates a GitHub release with `changelogithub`.
+4. No publish tokens are stored. Both registries use GitHub OIDC trusted publishing and need `id-token: write`.
+
+First-time Trusted Publishing setup, already done in the publisher accounts before the first tag:
+
+- Visual Studio Marketplace: publisher `froQ`, Trusted Publishing policy with Repository owner `0froq`, Repository `shikimoku`, Workflow `release.yml`, Environment empty.
+- Open VSX: namespace `froQ`, trusted publisher for `0froq/shikimoku`, workflow `release.yml`, environment empty.
+
+The extension is published under the `froQ` publisher. Do not republish an existing version; Marketplace rejects it. Bump the version and tag again for a fix.
