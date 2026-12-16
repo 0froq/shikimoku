@@ -19,13 +19,13 @@ Install this one package and you get the syntax tags for its languages, without 
 
 Targets editors that use TextMate grammars, starting with VS Code.
 
-Grammar sources can be based on `tm-grammars`.
+Grammar sources are based on `tm-grammars`.
 It only collects and normalizes TextMate grammars, contains no themes or colors, and is not an editor extension itself.
 shikimoku turns such grammars into a collection editors can use: it declares languages and file types, but starts no extension process and ships no themes.
+All 242 grammars in `tm-grammars` are included, along with its 18 injection grammars for embedded languages.
 
 Some languages depend on embedded languages and injection rules.
-Dropping them would make highlighting differ from that language's official highlighting.
-How to keep them is left for technical discussion.
+shikimoku keeps those rules so highlighting matches the upstream grammar.
 
 Semantic highlighting is out of scope.
 
@@ -40,8 +40,21 @@ The 式 comes from Shiki, and 式目 refers to a set of rules, entries.
 If suitable later, this side could be considered for donation to shikijs.
 That is not a decision now.
 
-The language list, sync method, packaging, and release are still to be decided.
+## Develop
+
+```bash
+pnpm install
+pnpm sync
+pnpm check
+pnpm test
+```
+
+`languages.json` holds the VS Code language metadata for each grammar.
+`pnpm sync` copies the grammars from the pinned `tm-grammars` version and regenerates `package.json` contributions and `THIRD_PARTY_NOTICES.md`.
+`pnpm check` also verifies the generated files are current.
+Do not edit `syntaxes/` or the generated `contributes` block by hand.
 
 ## License
 
 MIT. See `LICENSE`.
+The bundled grammars keep their upstream licenses. See `THIRD_PARTY_NOTICES.md`.
