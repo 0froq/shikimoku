@@ -1,0 +1,73 @@
+name: update tm-grammars
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.11.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24.21.0
+          cache: pnpm
+      - name: Resolve latest tm-grammars
+        id: latest
+        run: echo "version=$(npm view tm-grammars version)" >> "$GITHUB_OUTPUT"
+      - name: Update files
+        id: update
+        env:
+          VERSION: ${{ steps.latest.outputs.version }}
+        run: |
+          node - <<'EOF'
+          const fs = require('node:fs')
+          const version = process.env.VERSION
+          const file = 'pnpm-workspace.yaml'
+          const text = fs.readFileSync(file, 'utf8')
+          const next = text.replace(/^(    tm-grammars: ).+$/m, `$1${version}`)
+          if (next === text) process.exit(0)
+          fs.writeFileSync(file, next)
+          EOF
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+          pnpm install --no-frozen-lockfile
+          pnpm sync
+          pnpm fmt
+          pnpm check
+          pnpm test
+      - name: Create pull request
+        if: steps.update.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ steps.latest.outputs.version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "$EMAIL"
+          git checkout -b update-tm-grammars
+          git add -A
+          git commit -m "build: update tm-grammars to $VERSION"
+          git push --force origin HEAD:refs/heads/update-tm-grammars
+          OPEN=$(gh pr list --head update-tm-grammars --state open \
+            --json number --jq 'length')
+          if [ "$OPEN" = "0" ]; then
+            gh pr create \
+              --base main \
+              --head update-tm-grammars \
+              --title "build: update tm-grammars to $VERSION" \
+              --body "Updates tm-grammars to $VERSION and regenerates files."
+          fi
