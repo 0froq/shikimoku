@@ -87,7 +87,6 @@
           "ahk2"
         ],
         "extensions": [
-          ".ahk",
           ".ah2",
           ".ahk2"
         ]
@@ -128,7 +127,6 @@
           "Apex"
         ],
         "extensions": [
-          ".cls",
           ".apex",
           ".trigger"
         ]
@@ -421,7 +419,6 @@
           ".src",
           ".ss",
           ".wks",
-          ".bib",
           ".pco",
           ".eco",
           ".COBOL",
@@ -443,7 +440,6 @@
           ".SRC",
           ".SS",
           ".WKS",
-          ".BIB",
           ".PCO",
           ".ECO"
         ],
@@ -506,9 +502,6 @@
         "aliases": [
           "Rocq",
           "coq"
-        ],
-        "extensions": [
-          ".v"
         ]
       },
       {
@@ -1003,7 +996,6 @@
           ".vert",
           ".frag",
           ".frg",
-          ".fs",
           ".fsh",
           ".fshader",
           ".geo",
@@ -1094,8 +1086,6 @@
           "Hack"
         ],
         "extensions": [
-          ".php",
-          ".hh",
           ".hack"
         ],
         "firstLine": "^<\\?hh\\b.*|#!.*hhvm.*$"
@@ -1499,7 +1489,6 @@
           "kql"
         ],
         "extensions": [
-          ".csl",
           ".kusto",
           ".kql"
         ]
@@ -1657,8 +1646,7 @@
           "MATLAB"
         ],
         "extensions": [
-          ".matlab",
-          ".m"
+          ".matlab"
         ]
       },
       {
@@ -1946,32 +1934,23 @@
           "plsql"
         ],
         "extensions": [
-          ".sql",
-          ".ddl",
-          ".dml",
-          ".pkh",
-          ".pks",
-          ".pkb",
-          ".pck",
           ".pls",
+          ".plsql",
           ".plb",
-          ".bdy",
-          ".fnc",
-          ".idx",
-          ".mv",
+          ".pck",
+          ".pkb",
+          ".pks",
+          ".pkh",
           ".prc",
-          ".prg",
-          ".sch",
-          ".seq",
-          ".spc",
-          ".syn",
-          ".tab",
-          ".tbl",
-          ".tbp",
-          ".tps",
+          ".fnc",
           ".trg",
-          ".typ",
-          ".vw"
+          ".bdy",
+          ".spc",
+          ".tps",
+          ".tpb",
+          ".vw",
+          ".ddl",
+          ".dml"
         ]
       },
       {
@@ -2049,7 +2028,6 @@
           "Prolog"
         ],
         "extensions": [
-          ".pl",
           ".pro",
           ".prolog",
           ".plt",
@@ -2251,10 +2229,7 @@
           "riscv"
         ],
         "extensions": [
-          ".S",
-          ".s",
-          ".riscv",
-          ".asm"
+          ".riscv"
         ]
       },
       {
@@ -2300,7 +2275,6 @@
           ".gemspec",
           ".rake",
           ".ru",
-          ".erb",
           ".podspec",
           ".rbi"
         ],
@@ -2380,8 +2354,7 @@
         "extensions": [
           ".scm",
           ".ss",
-          ".sch",
-          ".rkt"
+          ".sch"
         ]
       },
       {
@@ -2450,7 +2423,6 @@
           ".zlogout",
           ".zshenv",
           ".zsh-theme",
-          ".fish",
           ".ksh",
           ".csh",
           ".cshrc",
@@ -2852,10 +2824,6 @@
         "id": "v",
         "aliases": [
           "V"
-        ],
-        "extensions": [
-          ".v",
-          ".vsh"
         ]
       },
       {
@@ -3021,7 +2989,6 @@
         ],
         "extensions": [
           ".wl",
-          ".m",
           ".wls",
           ".wlt",
           ".mt"
