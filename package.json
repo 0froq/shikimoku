@@ -4473,6 +4473,7 @@
       }
     ]
   },
+  "icon": "resources/icon.png",
   "engines": {
     "node": "^24.21.0 || >=26.0.0",
     "vscode": "^1.85.0"

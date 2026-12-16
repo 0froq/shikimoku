@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>shikimoku</title>
+  <rect width="128" height="128" rx="28" fill="#1b1b1d"/>
+  <rect x="1" y="1" width="126" height="126" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <rect x="24" y="39" width="36" height="10" rx="5" fill="#8ea2f4"/>
+  <rect x="65" y="39" width="36" height="10" rx="5" fill="#7cc78d"/>
+  <rect x="34" y="59" width="16" height="10" rx="5" fill="#e99a5b"/>
+  <rect x="55" y="59" width="46" height="10" rx="5" fill="#8ea2f4"/>
+  <rect x="24" y="79" width="24" height="10" rx="5" fill="#7cc78d"/>
+  <rect x="53" y="79" width="48" height="10" rx="5" fill="#e99a5b"/>
+</svg>
