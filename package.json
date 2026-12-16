@@ -1562,8 +1562,10 @@
           "Log"
         ],
         "extensions": [
-          ".log",
-          ".*.log.?"
+          ".log"
+        ],
+        "filenamePatterns": [
+          "*.log.*"
         ]
       },
       {
@@ -1666,10 +1668,6 @@
         ],
         "extensions": [
           ".mdc"
-        ],
-        "filenamePatterns": [
-          "*.md",
-          "*.mdc"
         ]
       },
       {

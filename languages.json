@@ -1165,9 +1165,9 @@
     "name": "log",
     "id": "log",
     "aliases": ["Log"],
-    "extensions": [".log", ".*.log.?"],
+    "extensions": [".log"],
     "filenames": [],
-    "filenamePatterns": []
+    "filenamePatterns": ["*.log.*"]
   },
   {
     "name": "logo",
@@ -1247,7 +1247,7 @@
     "aliases": ["MDC"],
     "extensions": [".mdc"],
     "filenames": [],
-    "filenamePatterns": ["*.md", "*.mdc"]
+    "filenamePatterns": []
   },
   {
     "name": "mdx",
