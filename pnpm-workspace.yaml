@@ -18,6 +18,7 @@ allowBuilds:
 catalogs:
   dev:
     '@types/node': ^24.10.1
+    bumpp: ^12.3.0
     oxlint-flat-config: ^0.4.0
     tm-grammars: 1.32.22
     typescript: ^6.0.3
